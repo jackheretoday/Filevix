@@ -3,7 +3,7 @@
 # 🛠️ Filevix – Local File Converter
 **Your 100% offline, privacy-first, cross-platform file processing powerhouse.**
 
-![Banner Placeholder](https://via.placeholder.com/1200x400/2C3E50/FFFFFF?text=Filevix+-+Local+File+Converter)
+![Banner Placeholder]([https://via.placeholder.com/1200x400/2C3E50/FFFFFF?text=Filevix+-+Local+File+Converter](https://images.pexels.com/photos/1269789/pexels-photo-1269789.jpeg))
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB.svg?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
